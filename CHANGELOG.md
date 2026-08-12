@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.4](https://github.com/andreiltd/componentize-qjs/compare/v0.4.3...v0.4.4) - 2026-08-12
+
+### Bug Fixes
+
+- *(deps)* update rust dependencies ([#73](https://github.com/andreiltd/componentize-qjs/pull/73))
+
+### Miscellaneous
+
+- *(deps)* update dependency @napi-rs/cli to v3.8.6 ([#74](https://github.com/andreiltd/componentize-qjs/pull/74))
+- *(deps)* update github ci dependencies ([#72](https://github.com/andreiltd/componentize-qjs/pull/72))
+- *(deps)* update dtolnay/rust-toolchain digest to 4360b52 ([#71](https://github.com/andreiltd/componentize-qjs/pull/71))
+
 ## [0.4.3](https://github.com/andreiltd/componentize-qjs/compare/v0.4.2...v0.4.3) - 2026-07-25
 
 ### Bug Fixes
